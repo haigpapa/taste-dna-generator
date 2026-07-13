@@ -115,9 +115,9 @@ export const GenerativeCanvas: React.FC<GenerativeCanvasProps> = (props) => {
         }
 
         // Receding horizontal lines (exponential spacing)
-        const rowCount = Math.floor(linesCount * density);
+        const rowCount = Math.max(2, Math.floor(linesCount * density));
         for (let i = 0; i < rowCount; i++) {
-          const norm = i / rowCount;
+          const norm = i / (rowCount - 1 || 1);
           // Exponential distribution to simulate perspective
           const y = vY + (p.height - vY) * p.pow(norm, 2.5);
           p.stroke(p.color(palette[1] || '#acb8bb'));
@@ -144,7 +144,7 @@ export const GenerativeCanvas: React.FC<GenerativeCanvasProps> = (props) => {
             p.rect(vX + w * 0.2, prevY, w * 0.9, tableH);
 
             // Draw repeating plate circles along tables
-            const plateCount = Math.floor(5 * density);
+            const plateCount = Math.max(2, Math.floor(5 * density));
             for (let j = 0; j < plateCount; j++) {
               const pX1 = p.map(j, 0, plateCount - 1, vX - w * 1.0, vX - w * 0.35);
               const pX2 = p.map(j, 0, plateCount - 1, vX + w * 0.3, vX + w * 0.95);
@@ -186,14 +186,14 @@ export const GenerativeCanvas: React.FC<GenerativeCanvasProps> = (props) => {
         scaleVal: number
       ) => {
         p.push();
-        const lines = Math.floor(25 * density);
+        const lines = Math.max(2, Math.floor(25 * density));
         const col1 = p.color(palette[0] || '#000000');
         const col2 = p.color(palette[3] || '#ffffff');
 
         p.background(col1);
 
         for (let i = 0; i < lines; i++) {
-          const norm = i / lines;
+          const norm = i / (lines - 1 || 1);
           const yStart = norm * p.height;
           const h = p.height / lines;
 
@@ -251,7 +251,7 @@ export const GenerativeCanvas: React.FC<GenerativeCanvasProps> = (props) => {
         p.push();
         p.background(palette[2] || '#0f051d'); // Rich dark purple base
 
-        const cols = Math.floor(12 * density);
+        const cols = Math.max(1, Math.floor(12 * density));
         const w = p.width / cols;
 
         for (let i = 0; i < cols; i++) {
@@ -267,7 +267,7 @@ export const GenerativeCanvas: React.FC<GenerativeCanvasProps> = (props) => {
           // Cascade columns with 3D ribbon effect
           const ribbonSegments = 30;
           for (let j = 0; j < ribbonSegments; j++) {
-            const segNorm = j / ribbonSegments;
+            const segNorm = j / (ribbonSegments - 1 || 1);
             const y = p.map(segNorm, 0, 1, yStart, yEnd);
             
             // Horizontal shift
@@ -404,16 +404,17 @@ export const GenerativeCanvas: React.FC<GenerativeCanvasProps> = (props) => {
         p.pop();
       };
 
-      // Film Grain Noise Overlay
+      // Film Grain Noise Overlay (Optimized to draw random points for high FPS performance)
       const drawNoiseOverlay = (p: p5) => {
-        p.loadPixels();
-        for (let i = 0; i < p.pixels.length; i += 4) {
-          const noiseVal = p.random(-8, 8);
-          p.pixels[i] = p.constrain(p.pixels[i] + noiseVal, 0, 255);
-          p.pixels[i + 1] = p.constrain(p.pixels[i + 1] + noiseVal, 0, 255);
-          p.pixels[i + 2] = p.constrain(p.pixels[i + 2] + noiseVal, 0, 255);
+        p.push();
+        // Translucent white/gray dots
+        p.stroke(255, 15);
+        p.strokeWeight(1);
+        const count = 800; // Fixed number of grain dots per frame is extremely fast
+        for (let i = 0; i < count; i++) {
+          p.point(p.random(p.width), p.random(p.height));
         }
-        p.updatePixels();
+        p.pop();
       };
     };
 
