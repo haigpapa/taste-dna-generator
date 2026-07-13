@@ -418,7 +418,7 @@ export const GenerativeCanvas: React.FC<GenerativeCanvasProps> = (props) => {
       };
     };
 
-    const p5Instance = new p5(sketch);
+    const p5Instance = new p5(sketch, containerRef.current || undefined);
 
     return () => {
       p5Instance.remove();
