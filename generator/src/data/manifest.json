@@ -1,0 +1,792 @@
+[
+  {
+    "filename": "Elias_climbs_tables_to_phone_202607122017 (1).jpeg",
+    "sizeBytes": 229850,
+    "width": 1920,
+    "height": 1071,
+    "palette": [
+      "#4f5452",
+      "#aeb9bd",
+      "#1d1d1d",
+      "#7d8788"
+    ],
+    "contrast": "low-cinematic",
+    "density": "geometric-mesh",
+    "spacing": "receding-perspective",
+    "hierarchy": "uniform-grid",
+    "composition_moves": "isometric-grid",
+    "visual_theme": "cinematic-grid"
+  },
+  {
+    "filename": "Elias_climbs_tables_to_phone_202607122017 (2).jpeg",
+    "sizeBytes": 244207,
+    "width": 1920,
+    "height": 1071,
+    "palette": [
+      "#4c483b",
+      "#707065",
+      "#0c0c0a",
+      "#9a9e96"
+    ],
+    "contrast": "low-cinematic",
+    "density": "geometric-mesh",
+    "spacing": "receding-perspective",
+    "hierarchy": "uniform-grid",
+    "composition_moves": "isometric-grid",
+    "visual_theme": "cinematic-grid"
+  },
+  {
+    "filename": "Elias_climbs_tables_to_phone_202607122021 (2).jpeg",
+    "sizeBytes": 281868,
+    "width": 1920,
+    "height": 1071,
+    "palette": [
+      "#232924",
+      "#525950",
+      "#78807a",
+      "#adb8b8"
+    ],
+    "contrast": "low-cinematic",
+    "density": "geometric-mesh",
+    "spacing": "receding-perspective",
+    "hierarchy": "uniform-grid",
+    "composition_moves": "isometric-grid",
+    "visual_theme": "cinematic-grid"
+  },
+  {
+    "filename": "Elias_climbs_tables_to_phone_202607122022 (2).jpeg",
+    "sizeBytes": 215252,
+    "width": 1920,
+    "height": 1071,
+    "palette": [
+      "#44443a",
+      "#1d1e1b",
+      "#5e635a",
+      "#8d9a97"
+    ],
+    "contrast": "low-cinematic",
+    "density": "geometric-mesh",
+    "spacing": "receding-perspective",
+    "hierarchy": "uniform-grid",
+    "composition_moves": "isometric-grid",
+    "visual_theme": "cinematic-grid"
+  },
+  {
+    "filename": "Elias_climbs_tables_to_phone_202607122022 (4).jpeg",
+    "sizeBytes": 228752,
+    "width": 1920,
+    "height": 1071,
+    "palette": [
+      "#49493e",
+      "#121110",
+      "#6c6e65",
+      "#9ea5a2"
+    ],
+    "contrast": "low-cinematic",
+    "density": "geometric-mesh",
+    "spacing": "receding-perspective",
+    "hierarchy": "uniform-grid",
+    "composition_moves": "isometric-grid",
+    "visual_theme": "cinematic-grid"
+  },
+  {
+    "filename": "Elias_climbs_tables_toward_phone_202607122018.jpeg",
+    "sizeBytes": 224067,
+    "width": 1920,
+    "height": 1071,
+    "palette": [
+      "#7c7362",
+      "#aba9a0",
+      "#1f1f19",
+      "#565041"
+    ],
+    "contrast": "low-cinematic",
+    "density": "geometric-mesh",
+    "spacing": "receding-perspective",
+    "hierarchy": "uniform-grid",
+    "composition_moves": "isometric-grid",
+    "visual_theme": "cinematic-grid"
+  },
+  {
+    "filename": "Gemini_Generated_Image_sik6f7sik6f7sik6.jpeg",
+    "sizeBytes": 247745,
+    "width": 1920,
+    "height": 1074,
+    "palette": [
+      "#fcfbfb",
+      "#251a3d",
+      "#c53f2a",
+      "#5e6585"
+    ],
+    "contrast": "low-cinematic",
+    "density": "geometric-mesh",
+    "spacing": "receding-perspective",
+    "hierarchy": "uniform-grid",
+    "composition_moves": "isometric-grid",
+    "visual_theme": "cinematic-grid"
+  },
+  {
+    "filename": "cosmos_102287683.jpeg",
+    "sizeBytes": 32441,
+    "width": 1080,
+    "height": 1080,
+    "palette": [
+      "#191919",
+      "#252525",
+      "#0d0d0d",
+      "#828282"
+    ],
+    "contrast": "mid-graded",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_1042648116.mp4",
+    "sizeBytes": 625670,
+    "width": 0,
+    "height": 0,
+    "palette": [
+      "#0e0e0e",
+      "#e5e5e5",
+      "#1a1a1a"
+    ],
+    "contrast": "low-cinematic",
+    "density": "geometric-mesh",
+    "spacing": "receding-perspective",
+    "hierarchy": "uniform-grid",
+    "composition_moves": "isometric-grid",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_1053061217.jpeg",
+    "sizeBytes": 53738,
+    "width": 1080,
+    "height": 1079,
+    "palette": [
+      "#d9c4ea",
+      "#8b35d5",
+      "#604f70",
+      "#000000"
+    ],
+    "contrast": "high-stark",
+    "density": "dense-curves",
+    "spacing": "top-heavy-offset",
+    "hierarchy": "giant-subject",
+    "composition_moves": "vertical-extrusion",
+    "visual_theme": "vertical-extrusion"
+  },
+  {
+    "filename": "cosmos_1105995184.jpeg",
+    "sizeBytes": 122206,
+    "width": 1346,
+    "height": 1920,
+    "palette": [
+      "#f2f2f2",
+      "#aaaaaa",
+      "#4d4d4d",
+      "#060606"
+    ],
+    "contrast": "high-stark",
+    "density": "high-frequency-stripes",
+    "spacing": "zebra-gutters",
+    "hierarchy": "text-bar-interrupt",
+    "composition_moves": "op-art-distortion",
+    "visual_theme": "op-art-scanline"
+  },
+  {
+    "filename": "cosmos_1186514884.jpeg",
+    "sizeBytes": 75248,
+    "width": 735,
+    "height": 920,
+    "palette": [
+      "#665b3a",
+      "#262429",
+      "#372f2b",
+      "#ddd4b1"
+    ],
+    "contrast": "mid-graded",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_1368373739.jpeg",
+    "sizeBytes": 37022,
+    "width": 1080,
+    "height": 1351,
+    "palette": [
+      "#848483",
+      "#f4f4f4",
+      "#101010",
+      "#3e3e3e"
+    ],
+    "contrast": "high-stark",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_1393601069.jpeg",
+    "sizeBytes": 48840,
+    "width": 1080,
+    "height": 1350,
+    "palette": [
+      "#e8e8e7",
+      "#fefefe",
+      "#d8d7d7",
+      "#6c635f"
+    ],
+    "contrast": "mid-graded",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_1408905873.jpeg",
+    "sizeBytes": 271305,
+    "width": 1242,
+    "height": 1920,
+    "palette": [
+      "#d2cece",
+      "#d56828",
+      "#f3f4f3",
+      "#b0809f"
+    ],
+    "contrast": "mid-graded",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_1430052943.jpeg",
+    "sizeBytes": 48597,
+    "width": 1080,
+    "height": 1350,
+    "palette": [
+      "#bcbcbc",
+      "#030303",
+      "#fdfdfd",
+      "#535353"
+    ],
+    "contrast": "high-stark",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_1433457720.jpeg",
+    "sizeBytes": 184213,
+    "width": 818,
+    "height": 1100,
+    "palette": [
+      "#c8c7c2",
+      "#5d5955",
+      "#9c968c",
+      "#e9e9e9"
+    ],
+    "contrast": "mid-graded",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_14482391.jpeg",
+    "sizeBytes": 180938,
+    "width": 1200,
+    "height": 956,
+    "palette": [
+      "#75727a",
+      "#584f44",
+      "#363c33",
+      "#19211a"
+    ],
+    "contrast": "mid-graded",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_1522380681.jpeg",
+    "sizeBytes": 60479,
+    "width": 470,
+    "height": 659,
+    "palette": [
+      "#cdc19b",
+      "#f5f3e4",
+      "#d9993b",
+      "#2a2825"
+    ],
+    "contrast": "high-stark",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_1602527706.jpeg",
+    "sizeBytes": 412542,
+    "width": 1357,
+    "height": 1920,
+    "palette": [
+      "#f4f1f0",
+      "#5f8def",
+      "#0e56f2",
+      "#b0c3ee"
+    ],
+    "contrast": "high-stark",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_1647767141.jpeg",
+    "sizeBytes": 71989,
+    "width": 595,
+    "height": 847,
+    "palette": [
+      "#735462",
+      "#e9282c",
+      "#f8ecec",
+      "#26354f"
+    ],
+    "contrast": "mid-graded",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_1674454946.jpeg",
+    "sizeBytes": 112294,
+    "width": 938,
+    "height": 1264,
+    "palette": [
+      "#bcbcbc",
+      "#e7e7e7",
+      "#fefefe",
+      "#606060"
+    ],
+    "contrast": "high-stark",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_1687131279.jpeg",
+    "sizeBytes": 158499,
+    "width": 1080,
+    "height": 1080,
+    "palette": [
+      "#3f3d3a",
+      "#ebe3d8",
+      "#a79e95",
+      "#dbd2c5"
+    ],
+    "contrast": "high-stark",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_1784494504.jpeg",
+    "sizeBytes": 447328,
+    "width": 1080,
+    "height": 1350,
+    "palette": [
+      "#8d724b",
+      "#a48f72",
+      "#51381f",
+      "#6b99b4"
+    ],
+    "contrast": "mid-graded",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_1810537715.jpeg",
+    "sizeBytes": 118142,
+    "width": 724,
+    "height": 1019,
+    "palette": [
+      "#dfdfe0",
+      "#578791",
+      "#b34c61",
+      "#363937"
+    ],
+    "contrast": "high-stark",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_1965721177.jpeg",
+    "sizeBytes": 86379,
+    "width": 600,
+    "height": 747,
+    "palette": [
+      "#b2b2b2",
+      "#f2f2f2",
+      "#d5d5d5",
+      "#ededed"
+    ],
+    "contrast": "mid-graded",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_209219507.jpeg",
+    "sizeBytes": 102522,
+    "width": 1080,
+    "height": 1350,
+    "palette": [
+      "#f4f4f4",
+      "#c4f118",
+      "#646f85",
+      "#c0c6c1"
+    ],
+    "contrast": "mid-graded",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_2104377346.gif",
+    "sizeBytes": 1500225,
+    "width": 800,
+    "height": 1113,
+    "palette": [
+      "#d9d9d8",
+      "#010101",
+      "#232324",
+      "#6d6c6c"
+    ],
+    "contrast": "high-stark",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_264070098.mp4",
+    "sizeBytes": 3061068,
+    "width": 0,
+    "height": 0,
+    "palette": [
+      "#0e0e0e",
+      "#e5e5e5",
+      "#1a1a1a"
+    ],
+    "contrast": "low-cinematic",
+    "density": "geometric-mesh",
+    "spacing": "receding-perspective",
+    "hierarchy": "uniform-grid",
+    "composition_moves": "isometric-grid",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_378633485.jpeg",
+    "sizeBytes": 204321,
+    "width": 1080,
+    "height": 1079,
+    "palette": [
+      "#503c3b",
+      "#7b6c67",
+      "#8593a8",
+      "#3c2f2f"
+    ],
+    "contrast": "mid-graded",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_461817001.jpeg",
+    "sizeBytes": 223140,
+    "width": 1080,
+    "height": 1349,
+    "palette": [
+      "#516482",
+      "#8fb0db",
+      "#2f3032",
+      "#373d47"
+    ],
+    "contrast": "mid-graded",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_519670405.jpeg",
+    "sizeBytes": 271608,
+    "width": 1535,
+    "height": 1920,
+    "palette": [
+      "#c0c0c0",
+      "#efefef",
+      "#959595",
+      "#19191a"
+    ],
+    "contrast": "high-stark",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_607262574.jpeg",
+    "sizeBytes": 113107,
+    "width": 1080,
+    "height": 1080,
+    "palette": [
+      "#0d0b0c",
+      "#b0b1aa",
+      "#dcdfd6",
+      "#858680"
+    ],
+    "contrast": "high-stark",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_628254092.jpeg",
+    "sizeBytes": 113107,
+    "width": 1080,
+    "height": 1080,
+    "palette": [
+      "#f0efe9",
+      "#686764",
+      "#0d0b0c",
+      "#b5b8af"
+    ],
+    "contrast": "high-stark",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_68377797.jpeg",
+    "sizeBytes": 321102,
+    "width": 1080,
+    "height": 1348,
+    "palette": [
+      "#030307",
+      "#1e1e22",
+      "#101c59",
+      "#0742e2"
+    ],
+    "contrast": "mid-graded",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_707027416.jpeg",
+    "sizeBytes": 216007,
+    "width": 1080,
+    "height": 1350,
+    "palette": [
+      "#cdd4dd",
+      "#bfc5cd",
+      "#77767e",
+      "#a8adb5"
+    ],
+    "contrast": "mid-graded",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_761787718.jpeg",
+    "sizeBytes": 152967,
+    "width": 857,
+    "height": 1233,
+    "palette": [
+      "#f8f7f7",
+      "#c1b7bf",
+      "#b11f2a",
+      "#f2f0f1"
+    ],
+    "contrast": "high-stark",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_777342740.jpeg",
+    "sizeBytes": 33707,
+    "width": 415,
+    "height": 642,
+    "palette": [
+      "#4f4f4f",
+      "#9b9b9b",
+      "#e6e6e6",
+      "#040404"
+    ],
+    "contrast": "high-stark",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_789653976.jpeg",
+    "sizeBytes": 35074,
+    "width": 1080,
+    "height": 1350,
+    "palette": [
+      "#f1f1f1",
+      "#d4d4d4",
+      "#e26a3c",
+      "#226aa7"
+    ],
+    "contrast": "mid-graded",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_842707602.jpeg",
+    "sizeBytes": 115102,
+    "width": 1080,
+    "height": 1350,
+    "palette": [
+      "#d68a8e",
+      "#bea6c8",
+      "#f06b4c",
+      "#ebe9e8"
+    ],
+    "contrast": "mid-graded",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "cosmos_867986078.jpeg",
+    "sizeBytes": 124367,
+    "width": 1080,
+    "height": 1080,
+    "palette": [
+      "#a09da3",
+      "#edecf2",
+      "#615d63",
+      "#cfcdd3"
+    ],
+    "contrast": "high-stark",
+    "density": "stark-negative-space",
+    "spacing": "wide-margins",
+    "hierarchy": "giant-subject",
+    "composition_moves": "gutter-split",
+    "visual_theme": "graphic-editorial"
+  },
+  {
+    "filename": "grok-21add4da-e253-45c4-b25a-4fc5db48d0bc.jpg",
+    "sizeBytes": 168573,
+    "width": 1792,
+    "height": 1008,
+    "palette": [
+      "#585345",
+      "#747268",
+      "#95948d",
+      "#2a2c26"
+    ],
+    "contrast": "low-cinematic",
+    "density": "geometric-mesh",
+    "spacing": "receding-perspective",
+    "hierarchy": "uniform-grid",
+    "composition_moves": "isometric-grid",
+    "visual_theme": "cinematic-grid"
+  },
+  {
+    "filename": "grok-2b1168d9-9525-4b88-87de-8df4135da6a4.jpg",
+    "sizeBytes": 181897,
+    "width": 1792,
+    "height": 1008,
+    "palette": [
+      "#9a9990",
+      "#3e3a2f",
+      "#878376",
+      "#6b6250"
+    ],
+    "contrast": "low-cinematic",
+    "density": "geometric-mesh",
+    "spacing": "receding-perspective",
+    "hierarchy": "uniform-grid",
+    "composition_moves": "isometric-grid",
+    "visual_theme": "cinematic-grid"
+  },
+  {
+    "filename": "grok-f1d124a2-4554-42dc-a8fd-6809a2883b84.jpg",
+    "sizeBytes": 192760,
+    "width": 1792,
+    "height": 1008,
+    "palette": [
+      "#a4a5a0",
+      "#1b1e19",
+      "#7e7e77",
+      "#59584d"
+    ],
+    "contrast": "low-cinematic",
+    "density": "geometric-mesh",
+    "spacing": "receding-perspective",
+    "hierarchy": "uniform-grid",
+    "composition_moves": "isometric-grid",
+    "visual_theme": "cinematic-grid"
+  }
+]
